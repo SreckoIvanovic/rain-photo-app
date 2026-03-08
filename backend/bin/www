@@ -1,0 +1,69 @@
+#!/usr/bin/env node
+
+// ucitavanje servera
+var app = require('../app');
+var debug = require('debug')('vaja3:server');
+var http = require('http');
+
+// port aplikacije
+var port = normalizePort(process.env.PORT || '3001');
+app.set('port', port);
+
+// kreiranje http servera
+var server = http.createServer(app);
+
+// pokretanje servera
+server.listen(port);
+server.on('error', onError);
+server.on('listening', onListening);
+
+// sredjivanje vrijednosti porta
+function normalizePort(val) {
+  var port = parseInt(val, 10);
+
+  if (isNaN(port)) {
+    // naziv pipe-a
+    return val;
+  }
+
+  if (port >= 0) {
+    // broj porta
+    return port;
+  }
+
+  return false;
+}
+
+// greske pri pokretanju servera
+function onError(error) {
+  if (error.syscall !== 'listen') {
+    throw error;
+  }
+
+  var bind = typeof port === 'string'
+    ? 'Pipe ' + port
+    : 'Port ' + port;
+
+  // najcesce greske porta
+  switch (error.code) {
+    case 'EACCES':
+      console.error(bind + ' requires elevated privileges');
+      process.exit(1);
+      break;
+    case 'EADDRINUSE':
+      console.error(bind + ' is already in use');
+      process.exit(1);
+      break;
+    default:
+      throw error;
+  }
+}
+
+// poruka kad server slusa
+function onListening() {
+  var addr = server.address();
+  var bind = typeof addr === 'string'
+    ? 'pipe ' + addr
+    : 'port ' + addr.port;
+  debug('Listening on ' + bind);
+}
