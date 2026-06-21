@@ -1,0 +1,23 @@
+{
+  "name": "rain-photo-app-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www",
+    "dev": "node --watch ./bin/www",
+    "check": "node --check app.js && node --check bin/www && node --check controllers/photoController.js && node --check controllers/userController.js && node --check models/photoModel.js && node --check models/userModel.js && node --check routes/photoRoutes.js && node --check routes/userRoutes.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-mongo": "^4.6.0",
+    "cookie-parser": "~1.4.4",
+    "cors": "^2.8.5",
+    "debug": "^4.4.3",
+    "express": "^4.22.2",
+    "express-session": "^1.17.2",
+    "http-errors": "^2.0.1",
+    "mongoose": "^6.2.8",
+    "morgan": "^1.11.0",
+    "multer": "^2.2.0"
+  }
+}
