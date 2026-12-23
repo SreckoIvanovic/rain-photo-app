@@ -61,6 +61,8 @@ npm install
 npm start
 ```
 
+Then open `http://localhost:3000`.
+
 The frontend defaults to `http://localhost:3001` for the API. Deployment
 platforms should set the variables documented in `backend/.env.example` and
 `frontend/.env.example` through their secret/configuration interface.
