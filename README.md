@@ -7,6 +7,8 @@ inappropriate content, and browse a time-decayed popularity ranking.
 This project began as university coursework and was reorganized into a clean,
 self-contained portfolio repository. Runtime uploads, embedded secrets, and
 generated Create React App assets are intentionally excluded.
+It was uploaded after the course, one file per commit, so the commit dates from
+March to June 2026 are approximate.
 
 ![The feed, newest photos first](docs/screenshots/feed.webp)
 
