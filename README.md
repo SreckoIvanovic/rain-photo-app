@@ -8,6 +8,14 @@ This project began as university coursework and was reorganized into a clean,
 self-contained portfolio repository. Runtime uploads, embedded secrets, and
 generated Create React App assets are intentionally excluded.
 
+![The feed, newest photos first](docs/screenshots/feed.webp)
+
+| Photo page: votes, reports and comments | Publishing a photo |
+|---|---|
+| ![Photo page](docs/screenshots/photo.webp) | ![Publishing form](docs/screenshots/publish.webp) |
+
+<sub>The interface is in Slovenian. The accounts and pictures are demo data.</sub>
+
 ## Features
 
 - Account registration and session-based authentication
